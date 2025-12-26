@@ -133,3 +133,18 @@ export const listMenu = [
 		link: "/"
 	},
 ]
+
+type Money = {
+	value: string;
+	icon: string;
+};
+
+export type DataProps = {
+	name: string;
+	avatar: string;
+	noti: number;
+	email: number;
+	level: number;
+	money: Money;
+	listMoney: Money[];
+};

@@ -1,23 +1,9 @@
 <script setup lang="ts">
 import { listMenu } from "~/mock/header";
+import type { DataProps } from "~/mock/header";
 
-type Money = {
-	value: number;
-	icon: string;
-};
-
-type DataProps = {
-	name: string;
-	link: string;
-	avatar: string;
-	noti: number;
-	email: number;
-	level: number;
-	money: Money;
-	listMoney: Money[];
-};
 const props = defineProps<{
-	data: DataProps;
+	data?: DataProps;
 }>();
 
 const showMenu = ref(false);

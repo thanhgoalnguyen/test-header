@@ -1,23 +1,8 @@
 <script setup lang="ts">
-import { listMenu } from "~/mock/header";
+import type { DataProps } from "~/mock/header";
 
-type Money = {
-	value: number;
-	icon: string;
-};
-
-type DataProps = {
-	name: string;
-	link: string;
-	avatar: string;
-	noti: number;
-	email: number;
-	level: number;
-	money: Money;
-	listMoney: Money[];
-};
 const props = defineProps<{
-	data: DataProps;
+	data?: DataProps;
 }>();
 
 const showMoney = ref(false);
@@ -44,7 +29,7 @@ const handleShowMoneyOutside = () => {
 		</button>
 		<div
 			v-show="showMoney"
-			class="absolute top-0 left-0 flex flex-col gap-1 w-[157px] h-[200px] p-[1px] bg-neutral-300 rounded-[18px] border border-dark-300 backdrop-blur-[50px] shadow-custom"
+			class="absolute top-0 left-0 flex flex-col gap-1 w-[157px] h-[174px] p-[1px] bg-neutral-300 rounded-[18px] border border-dark-300 backdrop-blur-[50px] shadow-custom"
 		>
 			<button @click="handleShowMoney" class="w-full h-[34px] px-2">
 				<MoneyHeader :data="data"></MoneyHeader>

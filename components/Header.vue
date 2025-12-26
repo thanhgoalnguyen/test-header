@@ -19,7 +19,6 @@ function handleLogin() {
 	<header
 		class="header-container grid grid-cols-2 w-full h-[81px] bg-header-gradient md:grid-cols-[488fr_1432fr] lg:h-[110px]"
 	>
-		<p>{{ headerData?.user?.time }}</p>
 		<div
 			class="flex justify-center items-center h-full px-[41px] bg-dark-100 rounded-tr-[40px] lg:justify-end lg:px-[10px] lg:bg-black lg:rounded-tr-[60px]"
 		>

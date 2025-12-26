@@ -1,21 +1,8 @@
 <script setup lang="ts">
-type Money = {
-	value: number;
-	icon: string;
-};
+import type { DataProps } from "~/mock/header";
 
-type DataProps = {
-	name: string;
-	link: string;
-	avatar: string;
-	noti: number;
-	email: number;
-	level: number;
-	money: Money;
-	listMoney: Money[];
-};
 const props = defineProps<{
-	data: DataProps;
+	data?: DataProps;
 }>();
 </script>
 

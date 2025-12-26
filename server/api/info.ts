@@ -19,7 +19,6 @@ export default defineEventHandler(async (event) => {
 				icon: "/icon/money-20000-2.svg"
 			},
 		],
-		time: new Date().toISOString()
 	}
 
 	return { user }
