@@ -17,6 +17,9 @@ export default defineNuxtConfig({
 			autoprefixer: {},
 		},
 	},
+	nitro: {
+		preset: 'vercel'
+	},
 	routeRules: {
 		'/': { isr: 600 },
 	},
